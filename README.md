@@ -77,7 +77,14 @@ Herramienta de auditoría para la consulta centralizada y exportación del histo
 
 [![portal-template-G](https://github-readme-stats.vercel.app/api/pin/?username=josegerardolv&repo=portal-template-G&theme=dark&hide_border=true)](https://github.com/josegerardolv/portal-template-G)
 [![ui-moto](https://github-readme-stats.vercel.app/api/pin/?username=josegerardolv&repo=ui-moto&theme=dark&hide_border=true)](https://github.com/josegerardolv/ui-moto)
-[![sisdoc-semovi](https://github-readme-stats.vercel.app/api/pin/?username=josegerardolv&repo=sisdoc-semovi&theme=dark&hide_border=true)](https://github.com/josegerardolv/sisdoc-semovi)
+
+### 📚 Capacitaciones — donde tuve más actividad
+El Sistema Integral de Capacitaciones es el proyecto de SEMOVI donde más trabajé, en frontend y backend:
+
+- **[ui-capacitaciones](https://github.com/josegerardolv/ui-capacitaciones)** — Frontend en Angular / TypeScript 🔒 Privado
+- **[ws-capacitaciones](https://github.com/josegerardolv/ws-capacitaciones)** — Backend en NestJS / TypeScript 🔒 Privado
+
+> Son repositorios privados de SEMOVI, por eso no se ven como tarjeta pública y sus commits no aparecen en la estadística pública de GitHub. Solo se ven si entras con tu cuenta.
 
 👉 [Ver todos mis repositorios](https://github.com/josegerardolv?tab=repositories)
 
@@ -87,10 +94,12 @@ Herramienta de auditoría para la consulta centralizada y exportación del histo
 
 <div align="center">
 
-![Estadísticas de GitHub](https://github-readme-stats.vercel.app/api?username=josegerardolv&show_icons=true&theme=dark&hide_border=true)
+![Estadísticas de GitHub](https://github-readme-stats.vercel.app/api?username=josegerardolv&show_icons=true&theme=dark&hide_border=true&include_all_commits=true&count_private=true)
 ![Lenguajes más usados](https://github-readme-stats.vercel.app/api/top-langs/?username=josegerardolv&layout=compact&theme=dark&hide_border=true)
 
 </div>
+
+> La estadística de arriba solo cuenta lo público. Por eso se veía tan baja: gran parte de mi trabajo en SEMOVI está en repositorios privados como Capacitaciones.
 
 ---
 
