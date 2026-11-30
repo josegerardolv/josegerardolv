@@ -75,8 +75,18 @@ Herramienta de auditoría para la consulta centralizada y exportación del histo
 
 ## 📌 Repositorios destacados
 
-[![portal-template-G](https://github-readme-stats.vercel.app/api/pin/?username=josegerardolv&repo=portal-template-G&theme=dark&hide_border=true)](https://github.com/josegerardolv/portal-template-G)
 [![ui-moto](https://github-readme-stats.vercel.app/api/pin/?username=josegerardolv&repo=ui-moto&theme=dark&hide_border=true)](https://github.com/josegerardolv/ui-moto)
+
+### 🏍️ Censo MOTO 2026
+Sistema de padrón y verificación pública de mototaxis, con lectura de códigos QR en tiempo real.
+
+- **[ui-moto](https://github.com/josegerardolv/ui-moto)** — Frontend en Angular / TypeScript
+- **[ws-moto](https://github.com/josegerardolv/ws-moto)** — Backend en NestJS / TypeScript 🔒 Privado
+
+### 🖨️ Reporte de Impresiones
+Herramienta de auditoría para la consulta centralizada y exportación del historial de impresiones de concesiones, con validación por hash SHA-256.
+
+- **[reporte-impresiones](https://github.com/josegerardolv/reporte-impresiones)** — Angular / TypeScript 🔒 Privado
 
 ### 📚 Capacitaciones — donde tuve más actividad
 El Sistema Integral de Capacitaciones es el proyecto de SEMOVI donde más trabajé, en frontend y backend:
@@ -84,7 +94,7 @@ El Sistema Integral de Capacitaciones es el proyecto de SEMOVI donde más trabaj
 - **[ui-capacitaciones](https://github.com/josegerardolv/ui-capacitaciones)** — Frontend en Angular / TypeScript 🔒 Privado
 - **[ws-capacitaciones](https://github.com/josegerardolv/ws-capacitaciones)** — Backend en NestJS / TypeScript 🔒 Privado
 
-> Son repositorios privados de SEMOVI, por eso no se ven como tarjeta pública y sus commits no aparecen en la estadística pública de GitHub. Solo se ven si entras con tu cuenta.
+> Los repositorios marcados 🔒 Privado son de SEMOVI, por eso no se ven como tarjeta pública y sus commits no aparecen en la estadística pública de GitHub. Solo se ven si entras con tu cuenta.
 
 👉 [Ver todos mis repositorios](https://github.com/josegerardolv?tab=repositories)
 
