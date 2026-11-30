@@ -1,10 +1,10 @@
 <div align="center">
 
-# 👋 Hola, soy José Gerardo Luis Valencia
+# Hola, soy José Gerardo Luis Valencia
 
 ### Licenciado en Computación · Desarrollador de Software & Soporte Técnico
 
-📍 Oaxaca, México · Desarrollo web e infraestructura TI
+Oaxaca, México · Desarrollo web e infraestructura TI
 
 [![GitHub](https://img.shields.io/badge/GitHub-josegerardolv-181717?style=for-the-badge&logo=github)](https://github.com/josegerardolv)
 [![Gmail](https://img.shields.io/badge/Gmail-luisvalenciajosegerardo75@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:luisvalenciajosegerardo75@gmail.com)
@@ -14,7 +14,7 @@
 
 ---
 
-Desarrollo **sistemas web institucionales** con Angular y NestJS, integro APIs REST con PostgreSQL y despliego aplicaciones contenerizadas con **Docker y Portainer**. También cuento con amplia trayectoria en soporte técnico, redes LAN y videovigilancia IP.
+Desarrollo sistemas web institucionales con Angular y NestJS, integro APIs REST con PostgreSQL y despliego aplicaciones contenerizadas con Docker y Portainer. También cuento con amplia trayectoria en soporte técnico, redes LAN y videovigilancia IP.
 
 ```typescript
 // Desarrollador — Oaxaca, MX
@@ -28,7 +28,7 @@ const gerardo = {
 };
 ```
 
-| 🏛️ 3 sistemas | 🕒 Desde 2020 | 💻 Angular + NestJS | 🐳 Docker |
+| 3 sistemas | Desde 2020 | Angular + NestJS | Docker |
 | :---: | :---: | :---: | :---: |
 | desarrollados para la SEMOVI de Oaxaca | redes y videovigilancia como independiente | stack principal full-stack | despliegues contenerizados en producción |
 
@@ -59,15 +59,15 @@ const gerardo = {
 
 ## 🏛️ Sistemas destacados — SEMOVI, Oaxaca (2025–2026)
 
-### 📚 Sistema Integral de Capacitaciones
+### Sistema Integral de Capacitaciones
 Plataforma institucional para la administración académica, emisión de constancias con firma y coordenadas dinámicas en PDF, y control de aforos.
 `NestJS` `Angular` `PostgreSQL` `OIDC` `Amazon SES`
 
-### 🏍️ Sistema de Censo “MOTO 2026”
+### Sistema de Censo “MOTO 2026”
 Sistema de padrón y verificación pública de mototaxis, con lectura de códigos QR en tiempo real para verificación ciudadana y autocompletado geográfico por código postal.
 `Angular` `REST API` `Códigos QR` `UUID`
 
-### 🖨️ Sistema de Reporte de Impresiones
+### Sistema de Reporte de Impresiones
 Herramienta de auditoría para la consulta centralizada y exportación del historial de impresiones de concesiones, con validación de seguridad por hash SHA-256.
 `Angular` `RBAC` `SHA-256` `CSV / PDF`
 
@@ -77,40 +77,15 @@ Herramienta de auditoría para la consulta centralizada y exportación del histo
 
 [![ui-moto](https://github-readme-stats.vercel.app/api/pin/?username=josegerardolv&repo=ui-moto&theme=dark&hide_border=true)](https://github.com/josegerardolv/ui-moto)
 [![sisdoc-semovi](https://github-readme-stats.vercel.app/api/pin/?username=josegerardolv&repo=sisdoc-semovi&theme=dark&hide_border=true)](https://github.com/josegerardolv/sisdoc-semovi)
-[![PortafolioGera](https://github-readme-stats.vercel.app/api/pin/?username=josegerardolv&repo=PortafolioGera&theme=dark&hide_border=true)](https://github.com/josegerardolv/PortafolioGera)
 
-| Repositorio | Proyecto |
-| --- | --- |
-| [ui-moto](https://github.com/josegerardolv/ui-moto) / [ws-moto](https://github.com/josegerardolv/ws-moto) 🔒 | 🏍️ Censo MOTO 2026 |
-| [reporte-impresiones](https://github.com/josegerardolv/reporte-impresiones) 🔒 | 🖨️ Reporte de Impresiones |
-| [ui-capacitaciones](https://github.com/josegerardolv/ui-capacitaciones) / [ws-capacitaciones](https://github.com/josegerardolv/ws-capacitaciones) 🔒 | 📚 Capacitaciones |
-| [Restaurante-sound](https://github.com/josegerardolv/Restaurante-sound) 🔒 | 🍽️ Sistema para Restaurantes |
+- **Censo MOTO 2026:** [ui-moto](https://github.com/josegerardolv/ui-moto) (Angular / TypeScript) · [ws-moto](https://github.com/josegerardolv/ws-moto) (NestJS / TypeScript, privado)
+- **Reporte de Impresiones:** [reporte-impresiones](https://github.com/josegerardolv/reporte-impresiones) (Angular / TypeScript, privado)
+- **Capacitaciones:** [ui-capacitaciones](https://github.com/josegerardolv/ui-capacitaciones) (Angular / TypeScript, privado) · [ws-capacitaciones](https://github.com/josegerardolv/ws-capacitaciones) (NestJS / TypeScript, privado)
+- **Sistema para Restaurantes:** [Restaurante-sound](https://github.com/josegerardolv/Restaurante-sound) (TypeScript, privado)
 
-### 🏍️ Censo MOTO 2026
-Sistema de padrón y verificación pública de mototaxis, con lectura de códigos QR en tiempo real.
+Los repositorios privados son de SEMOVI, por eso no se ven como tarjeta pública.
 
-- **[ui-moto](https://github.com/josegerardolv/ui-moto)** — Frontend en Angular / TypeScript
-- **[ws-moto](https://github.com/josegerardolv/ws-moto)** — Backend en NestJS / TypeScript 🔒 Privado
-
-### 🖨️ Reporte de Impresiones
-Herramienta de auditoría para la consulta centralizada y exportación del historial de impresiones de concesiones, con validación por hash SHA-256.
-
-- **[reporte-impresiones](https://github.com/josegerardolv/reporte-impresiones)** — Angular / TypeScript 🔒 Privado
-
-### 🍽️ Sistema para Restaurantes
-Sistema para restaurantes que estaba haciendo.
-
-- **[Restaurante-sound](https://github.com/josegerardolv/Restaurante-sound)** — TypeScript 🔒 Privado
-
-### 📚 Capacitaciones — donde tuve más actividad
-El Sistema Integral de Capacitaciones es el proyecto de SEMOVI donde más trabajé, en frontend y backend:
-
-- **[ui-capacitaciones](https://github.com/josegerardolv/ui-capacitaciones)** — Frontend en Angular / TypeScript 🔒 Privado
-- **[ws-capacitaciones](https://github.com/josegerardolv/ws-capacitaciones)** — Backend en NestJS / TypeScript 🔒 Privado
-
-> Los repositorios marcados 🔒 Privado son de SEMOVI, por eso no se ven como tarjeta pública y sus commits no aparecen en la estadística pública de GitHub. Solo se ven si entras con tu cuenta.
-
-👉 [Ver todos mis repositorios](https://github.com/josegerardolv?tab=repositories)
+[Ver todos mis repositorios](https://github.com/josegerardolv?tab=repositories)
 
 ---
 
@@ -131,7 +106,7 @@ El Sistema Integral de Capacitaciones es el proyecto de SEMOVI donde más trabaj
 - **Ene 2020 — Presente · Independiente** — Técnico e Instalador de Videovigilancia y Redes. Proyectos de videovigilancia IP y analógica, cableado estructurado (T568B), redes LAN y mantenimiento de equipos de cómputo.
 - **Feb 2023 — Nov 2024 · Italian Coffee Company** — Mantenimiento de Cómputo y Sistemas Operativos. Mantenimiento de hardware y software en sistemas POS, parches de seguridad y administración de redes.
 
-### 🏆 Logros técnicos
+**Logros técnicos**
 
 - **Despliegue y contenerización con Docker y Portainer:** configuración y refactorización de Dockerfiles para despliegues en caliente, gestión de variables de entorno y levantamiento de contenedores de producción.
 - **Optimización de bases de datos:** limpieza y saneamiento de datos en PostgreSQL para unificación de registros (CURP / licencias) y optimización de consultas reduciendo peticiones N+1.
@@ -152,5 +127,3 @@ El Sistema Integral de Capacitaciones es el proyecto de SEMOVI donde más trabaj
 - **GitHub:** [@josegerardolv](https://github.com/josegerardolv)
 - **Correo:** luisvalenciajosegerardo75@gmail.com
 - **WhatsApp:** [+52 951 430 2007](https://wa.me/529514302007)
-
-🌐 Mi perfil público: https://muse.ai/s/perfil-de-programador-x0x06xs0xhqcxgxgxh/nvnysT3hrJR1eWUBFgBmADeXk3y7LZGCEaAP2d5Qk0U
