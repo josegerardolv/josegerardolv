@@ -76,6 +76,8 @@ Herramienta de auditoría para la consulta centralizada y exportación del histo
 ## 📌 Repositorios destacados
 
 [![ui-moto](https://github-readme-stats.vercel.app/api/pin/?username=josegerardolv&repo=ui-moto&theme=dark&hide_border=true)](https://github.com/josegerardolv/ui-moto)
+[![sisdoc-semovi](https://github-readme-stats.vercel.app/api/pin/?username=josegerardolv&repo=sisdoc-semovi&theme=dark&hide_border=true)](https://github.com/josegerardolv/sisdoc-semovi)
+[![PortafolioGera](https://github-readme-stats.vercel.app/api/pin/?username=josegerardolv&repo=PortafolioGera&theme=dark&hide_border=true)](https://github.com/josegerardolv/PortafolioGera)
 
 | Repositorio | Proyecto |
 | --- | --- |
@@ -114,23 +116,12 @@ El Sistema Integral de Capacitaciones es el proyecto de SEMOVI donde más trabaj
 
 ## 📊 Mi GitHub
 
-### Mi actividad real
-
-| | |
-| --- | --- |
-| 🏛️ Sistemas SEMOVI en producción | **3** — Capacitaciones, Censo MOTO 2026 y Reporte de Impresiones |
-| 📁 Repositorios en mi cuenta | **17** en total |
-| 💻 Commits públicos (total) | **43** — es lo que cuenta la tarjeta de abajo |
-| 🔒 Trabajo en repos privados | Capacitaciones, Moto, Reporte de Impresiones y Restaurante — no se cuenta en la tarjeta pública |
-
 <div align="center">
 
 ![Estadísticas de GitHub](https://github-readme-stats.vercel.app/api?username=josegerardolv&show_icons=true&theme=dark&hide_border=true&include_all_commits=true)
 ![Lenguajes más usados](https://github-readme-stats.vercel.app/api/top-langs/?username=josegerardolv&layout=compact&theme=dark&hide_border=true)
 
 </div>
-
-> La tarjeta de arriba solo cuenta lo público, por eso se ve baja: gran parte de mi trabajo en SEMOVI está en repositorios privados como Capacitaciones. Esa tarjeta no se puede forzar a contar lo privado, se actualiza sola cada pocas horas.
 
 ---
 
