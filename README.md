@@ -77,6 +77,13 @@ Herramienta de auditoría para la consulta centralizada y exportación del histo
 
 [![ui-moto](https://github-readme-stats.vercel.app/api/pin/?username=josegerardolv&repo=ui-moto&theme=dark&hide_border=true)](https://github.com/josegerardolv/ui-moto)
 
+| Repositorio | Proyecto |
+| --- | --- |
+| [ui-moto](https://github.com/josegerardolv/ui-moto) / [ws-moto](https://github.com/josegerardolv/ws-moto) 🔒 | 🏍️ Censo MOTO 2026 |
+| [reporte-impresiones](https://github.com/josegerardolv/reporte-impresiones) 🔒 | 🖨️ Reporte de Impresiones |
+| [ui-capacitaciones](https://github.com/josegerardolv/ui-capacitaciones) / [ws-capacitaciones](https://github.com/josegerardolv/ws-capacitaciones) 🔒 | 📚 Capacitaciones |
+| [Restaurante-sound](https://github.com/josegerardolv/Restaurante-sound) 🔒 | 🍽️ Sistema para Restaurantes |
+
 ### 🏍️ Censo MOTO 2026
 Sistema de padrón y verificación pública de mototaxis, con lectura de códigos QR en tiempo real.
 
@@ -87,6 +94,11 @@ Sistema de padrón y verificación pública de mototaxis, con lectura de código
 Herramienta de auditoría para la consulta centralizada y exportación del historial de impresiones de concesiones, con validación por hash SHA-256.
 
 - **[reporte-impresiones](https://github.com/josegerardolv/reporte-impresiones)** — Angular / TypeScript 🔒 Privado
+
+### 🍽️ Sistema para Restaurantes
+Sistema para restaurantes que estaba haciendo.
+
+- **[Restaurante-sound](https://github.com/josegerardolv/Restaurante-sound)** — TypeScript 🔒 Privado
 
 ### 📚 Capacitaciones — donde tuve más actividad
 El Sistema Integral de Capacitaciones es el proyecto de SEMOVI donde más trabajé, en frontend y backend:
