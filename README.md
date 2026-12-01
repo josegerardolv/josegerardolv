@@ -127,3 +127,5 @@ Los repositorios privados son de SEMOVI, por eso no se ven como tarjeta pública
 - **GitHub:** [@josegerardolv](https://github.com/josegerardolv)
 - **Correo:** luisvalenciajosegerardo75@gmail.com
 - **WhatsApp:** [+52 951 430 2007](https://wa.me/529514302007)
+
+Mi perfil público: https://muse.ai/s/perfil-de-programador-x0x06xs0xhqcxgxgxh/nvnysT3hrJR1eWUBFgBmADeXk3y7LZGCEaAP2d5Qk0U
